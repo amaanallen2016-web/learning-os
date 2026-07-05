@@ -3,85 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Verity - The Universal Engine</title>
+    <title>Verity</title>
     <style>
-        :root {
-            --primary: #6366f1;
-            --dark: #0f172a;
-            --glass: rgba(255, 255, 255, 0.05);
-            --border: rgba(255, 255, 255, 0.1);
-        }
         body {
             margin: 0;
             font-family: 'Segoe UI', sans-serif;
-            background: var(--dark);
+            background: #0f172a;
             color: white;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            min-height: 100vh;
+            padding: 1rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
         }
-        h1 {
-            font-size: 3rem;
-            margin: 2rem 0 1rem;
-            background: linear-gradient(45deg, #fff, var(--primary));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+        h1 { text-align: center; margin-top: 1rem; background: linear-gradient(45deg, #fff, #6366f1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
         /* Search Bar */
-        .search-container {
-            width: 90%;
-            max-width: 600px;
-            background: var(--glass);
-            border: 1px solid var(--border);
+        .search-box {
+            display: flex;
+            background: rgba(255,255,255,0.1);
             border-radius: 50px;
             padding: 0.5rem;
-            display: flex;
-            margin-bottom: 3rem;
+            margin-bottom: 2rem;
         }
         select {
-            background: transparent;
-            border: none;
-            color: #aaa;
-            padding: 0 1rem;
-            cursor: pointer;
+            background: transparent; border: none; color: #ccc; padding: 0 1rem; font-size: 0.9rem; cursor: pointer;
         }
         input {
-            flex: 1;
-            background: transparent;
-            border: none;
-            color: white;
-            font-size: 1.2rem;
-            padding: 0 1rem;
-            outline: none;
+            flex: 1; background: transparent; border: none; color: white; font-size: 1rem; padding: 0 1rem; outline: none;
         }
-        button {
-            background: var(--primary);
-            border: none;
-            padding: 0 2rem;
-            border-radius: 40px;
-            cursor: pointer;
-            font-weight: bold;
-            color: white;
-            transition: 0.2s;
-        }
-        button:hover { background: #4f46e5; }
+        button { background: #6366f1; border: none; padding: 0 1.5rem; border-radius: 30px; font-weight: bold; cursor: pointer; }
 
         /* AI Section */
-        .ai-container {
+        .ai-box {
             text-align: center;
-            margin: 1rem 0;
-            width: 90%;
-            max-width: 600px;
+            background: rgba(255,255,255,0.05);
+            padding: 1rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
         }
-        .ai-orb {
-            width: 60px;
-            height: 60px;
-            background: radial-gradient(circle, #6366f1, #000);
-            border-radius: 50%;
-            margin: 0 auto 10px;
-            box-shadow: 0 0 20px var(--primary);
-            animation: pulse 2s infinite;
-        }
-        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
-        .ai-output { min-height: 24px; color: #a5b4fc;
+        .orb { width: 40px; height: 40px; background: #6366f1; border-radius: 50%; margin: 0 auto 10px; animation: pulse 1.5s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); box-shadow: 0 0 10px #6366f1; } 50% { transform: scale(1.2); box-shadow: 0 0 30px #6366f1; } 100% { transform: scale(1); box-shadow: 0 0 10px #6366f1; } }
+
+        /* Viruses Section */
+        .section { margin-bottom: 2rem; }
+        .card { background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 10px; margin-bottom: 1rem; border: 1px solid rgba(255,255,255,0.1); }
+        .card h3 { margin-top:
